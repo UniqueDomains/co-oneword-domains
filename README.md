@@ -4,9 +4,9 @@
 
 1,000 real .co one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. Unique.domains tracks [83,079 names on .co](https://unique.domains/tld/co); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. Unique.domains tracks [83,132 names on .co](https://unique.domains/tld/co); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
 
-15,463 one-word .co names are free to register today, from $2.37 the first year at Porkbun. Renewal there $31.20, 13 times the first year. 582 .co sales in the last 12 months, median $802.
+15,496 one-word .co names are free to register today, from $2.37 the first year at Porkbun. Renewal there $31.20, 13 times the first year. 582 .co sales in the last 12 months, median $802.
 
 Live page: [unique.domains/tld/co](https://unique.domains/tld/co?utm_source=github&utm_medium=referral&utm_campaign=repo_co_oneword_domains&utm_content=top_tld_page)
 
@@ -33,25 +33,25 @@ The first 20 rows of the file, in the file's order.
 | domain            | status    | purchase_price | renewal_price | attractiveness | demand | length |
 | ----------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
 | godhood.co        | premium   | $250           | $302.50       | high           | low    | 7      |
-| accrementition.co | available | $12.50         | —             | high           | high   | 14     |
+| accrementition.co | available | $15.53         | $31.05        | high           | high   | 14     |
 | fop.co            | resell    | —              | —             | high           | low    | 3      |
 | zettagram.co      | available | $15.53         | $31.05        | high           | high   | 9      |
 | reunited.co       | resell    | —              | —             | high           | low    | 8      |
 | coneless.co       | available | —              | —             | high           | low    | 8      |
 | textures.co       | resell    | —              | —             | high           | low    | 8      |
-| flaking.co        | premium   | $302.50        | $302.50       | high           | medium | 7      |
+| intermit.co       | resell    | —              | —             | high           | low    | 8      |
+| flaking.co        | premium   | $250           | $302.50       | high           | medium | 7      |
 | outness.co        | available | $19.49         | $38.99        | high           | high   | 7      |
 | hydrolyze.co      | premium   | $517.50        | $517.50       | high           | low    | 9      |
 | reinvestment.co   | premium   | $103.50        | $103.50       | high           | low    | 12     |
+| tipsy.co          | resell    | —              | —             | high           | low    | 5      |
 | blighted.co       | premium   | $116           | $116          | high           | low    | 8      |
 | whitespace.co     | resell    | —              | —             | high           | low    | 10     |
 | thermometers.co   | premium   | —              | —             | high           | low    | 12     |
 | goliath.co        | resell    | —              | —             | high           | low    | 7      |
 | arced.co          | premium   | $1,107         | $1,107        | high           | low    | 5      |
-| campaigning.co    | available | —              | —             | high           | low    | 11     |
 | molars.co         | premium   | $500           | —             | high           | low    | 6      |
 | isolates.co       | premium   | $110           | $110          | high           | low    | 8      |
-| randoms.co        | premium   | $325           | $325          | high           | low    | 7      |
 
 ## What is in the data
 
@@ -70,7 +70,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 22,195 names in the live list today.
+- The files hold 1,000 rows of the 24,633 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
