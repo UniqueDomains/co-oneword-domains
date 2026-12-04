@@ -4,9 +4,9 @@
 
 1,000 real .co one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. Unique.domains tracks [91,738 names on .co](https://unique.domains/tld/co); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. Unique.domains tracks [94,345 names on .co](https://unique.domains/tld/co); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
 
-16,932 one-word .co names are free to register today, from $2.20 the first year at Dynadot. Renewal there $31.20, 14 times the first year. 581 .co sales in the last 12 months, median $800.
+17,960 one-word .co names are free to register today, from $2.20 the first year at Dynadot. Renewal there $31.20, 14 times the first year. 581 .co sales in the last 12 months, median $800.
 
 Live page: [unique.domains/tld/co](https://unique.domains/tld/co?utm_source=github&utm_medium=referral&utm_campaign=repo_co_oneword_domains&utm_content=top_tld_page)
 
@@ -70,7 +70,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 31,652 names in the live list today.
+- The files hold 1,000 rows of the 33,015 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
