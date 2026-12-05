@@ -1,18 +1,26 @@
-# Available .CO One-Word Domains
+# 18,484 Available One-Word .co Domains
 
-**Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_co_oneword_domains&utm_content=top_home).
+18,484 one-word .co names are free to register today, from $2.20 the first year at Dynadot. Renewal there $31.20, 14 times the first year. 580 .co sales in the last 12 months, median $802.
 
-1,000 real .co one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
+This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/co?utm_source=github&utm_medium=referral&utm_campaign=repo_co_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-Each word exists once on each ending. Unique.domains tracks [94,345 names on .co](https://unique.domains/tld/co); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+**[See all 18,484 names at unique.domains/tld/co](https://unique.domains/tld/co?utm_source=github&utm_medium=referral&utm_campaign=repo_co_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/co-oneword-domains/raw/main/co.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/co-oneword-domains/raw/main/co.json) • [.com list (4,549 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (42,615 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (19,453)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/co-oneword-domains/stargazers)
 
-17,960 one-word .co names are free to register today, from $2.20 the first year at Dynadot. Renewal there $31.20, 14 times the first year. 581 .co sales in the last 12 months, median $800.
+**How many one-word .co domains are still available?**
 
-Live page: [unique.domains/tld/co](https://unique.domains/tld/co?utm_source=github&utm_medium=referral&utm_campaign=repo_co_oneword_domains&utm_content=top_tld_page)
+18,484 of the 95,643 .co names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
-<img alt="updated: daily" src="https://img.shields.io/badge/updated-daily-0969da"> <img alt="extract: 1,000 rows" src="https://img.shields.io/badge/extract-1%2C000%20rows-8250df"> <img alt="formats: CSV | JSON" src="https://img.shields.io/badge/formats-CSV%20%7C%20JSON-f59e0b"> <img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-2ea44f">
+**How much does a .co domain cost?**
+
+Dynadot is the cheapest first year today at $2.20, and renews at $31.20.
+
+**What do .co domains sell for?**
+
+580 .co sales in the last 12 months, median $802.
 
 ## Download
+
+<img alt="updated: daily" src="https://img.shields.io/badge/updated-daily-0969da"> <img alt="extract: 1,000 rows" src="https://img.shields.io/badge/extract-1%2C000%20rows-8250df"> <img alt="formats: CSV | JSON" src="https://img.shields.io/badge/formats-CSV%20%7C%20JSON-f59e0b"> <img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-2ea44f">
 
 - [co.csv](https://github.com/UniqueDomains/co-oneword-domains/raw/main/co.csv), 1,000 rows
 - [co.json](https://github.com/UniqueDomains/co-oneword-domains/raw/main/co.json), 1,000 rows
@@ -24,34 +32,34 @@ df = pd.read_csv("https://raw.githubusercontent.com/UniqueDomains/co-oneword-dom
 print(df.head())
 ```
 
-Also on Kaggle, with every ending: [One-Word Domains by Ending](https://www.kaggle.com/datasets/uniquedomains/one-word-domains-by-ending).
+Also on <a href="https://www.kaggle.com/datasets/uniquedomains/one-word-domains-by-ending"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?logo=kaggle&logoColor=white"></a> <a href="https://huggingface.co/datasets/UniqueDomains/oneword-domains-by-ending"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black"></a>
 
 ## Sample rows
 
-The first 20 rows of the file, in the file's order.
+The first 20 names of the file in alphabetical order.
 
-| domain            | status    | purchase_price | renewal_price | attractiveness | demand | length |
-| ----------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
-| godhood.co        | premium   | $250           | $302.50       | high           | low    | 7      |
-| accrementition.co | available | $15.53         | $31.05        | high           | high   | 14     |
-| fop.co            | resell    | —              | —             | high           | low    | 3      |
-| zettagram.co      | available | $15.53         | $31.05        | high           | high   | 9      |
-| reunited.co       | resell    | —              | —             | high           | low    | 8      |
-| coneless.co       | available | —              | —             | high           | low    | 8      |
-| textures.co       | resell    | —              | —             | high           | low    | 8      |
-| intermit.co       | resell    | —              | —             | high           | low    | 8      |
-| flaking.co        | premium   | $325           | $325          | high           | low    | 7      |
-| outness.co        | available | $19.49         | $38.99        | high           | high   | 7      |
-| hydrolyze.co      | premium   | $517.50        | $517.50       | high           | low    | 9      |
-| reinvestment.co   | premium   | $103.50        | $103.50       | high           | low    | 12     |
-| tipsy.co          | resell    | —              | —             | high           | medium | 5      |
-| blighted.co       | premium   | $116           | $116          | high           | low    | 8      |
-| whitespace.co     | resell    | —              | —             | high           | medium | 10     |
-| thermometers.co   | premium   | —              | —             | high           | low    | 12     |
-| goliath.co        | resell    | —              | —             | high           | low    | 7      |
-| arced.co          | premium   | $1,107         | $1,107        | high           | low    | 5      |
-| campaigning.co    | available | —              | —             | high           | low    | 11     |
-| molars.co         | premium   | $500           | —             | high           | low    | 6      |
+| domain            | status    | purchase_price | renewal_price | demand | length |
+| ----------------- | --------- | -------------- | ------------- | ------ | ------ |
+| abaxial.co        | premium   | $325           | $325          | low    | 7      |
+| abigails.co       | available | —              | —             | low    | 8      |
+| abiologic.co      | available | $19.49         | $38.99        | high   | 9      |
+| abiotically.co    | available | —              | —             | low    | 11     |
+| abnormally.co     | premium   | $116           | $116          | low    | 10     |
+| abolition.co      | premium   | $116           | $116          | low    | 9      |
+| abolitionise.co   | available | $4.98          | $45.48        | low    | 12     |
+| academies.co      | premium   | —              | —             | low    | 9      |
+| accentuates.co    | available | —              | —             | low    | 11     |
+| accrementitial.co | available | —              | —             | high   | 14     |
+| accrementition.co | available | $15.53         | $31.05        | high   | 14     |
+| accustomise.co    | available | $4.98          | $45.48        | low    | 11     |
+| acerbic.co        | premium   | $250           | $302.50       | low    | 7      |
+| aciduric.co       | available | $30            | $30           | low    | 8      |
+| addulce.co        | available | $12.50         | $31.05        | low    | 7      |
+| adenological.co   | available | $15.53         | $31.05        | high   | 12     |
+| adjunctive.co     | premium   | $103.50        | $103.50       | low    | 10     |
+| adoring.co        | premium   | $302.50        | $302.50       | low    | 7      |
+| aerifier.co       | available | $19.49         | $38.99        | low    | 8      |
+| affiance.co       | premium   | $100           | —             | low    | 8      |
 
 ## What is in the data
 
@@ -70,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 33,015 names in the live list today.
+- The files hold 1,000 rows of the 35,622 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
