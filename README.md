@@ -1,14 +1,14 @@
-# 18,484 Available One-Word .co Domains
+# 20,130 Available One-Word .co Domains
 
-18,484 one-word .co names are free to register today, from $2.20 the first year at Dynadot. Renewal there $31.20, 14 times the first year. 580 .co sales in the last 12 months, median $802.
+20,130 one-word .co names are free to register today, from $2.20 the first year at Dynadot. Renewal there $31.20, 14 times the first year. 584 .co sales in the last 12 months, median $810.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/co?utm_source=github&utm_medium=referral&utm_campaign=repo_co_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 18,484 names at unique.domains/tld/co](https://unique.domains/tld/co?utm_source=github&utm_medium=referral&utm_campaign=repo_co_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/co-oneword-domains/raw/main/co.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/co-oneword-domains/raw/main/co.json) • [.com list (4,549 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (42,615 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (19,453)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/co-oneword-domains/stargazers)
+**[See all 20,130 names at unique.domains/tld/co](https://unique.domains/tld/co?utm_source=github&utm_medium=referral&utm_campaign=repo_co_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/co-oneword-domains/raw/main/co.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/co-oneword-domains/raw/main/co.json) • [.com list (5,194 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (44,891 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (20,529)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/co-oneword-domains/stargazers)
 
 **How many one-word .co domains are still available?**
 
-18,484 of the 95,643 .co names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+20,130 of the 98,313 .co names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .co domain cost?**
 
@@ -16,7 +16,7 @@ Dynadot is the cheapest first year today at $2.20, and renews at $31.20.
 
 **What do .co domains sell for?**
 
-580 .co sales in the last 12 months, median $802.
+584 .co sales in the last 12 months, median $810.
 
 ## Download
 
@@ -43,12 +43,13 @@ The first 20 names of the file in alphabetical order.
 | abaxial.co        | premium   | $325           | $325          | low    | 7      |
 | abigails.co       | available | —              | —             | low    | 8      |
 | abiologic.co      | available | $19.49         | $38.99        | high   | 9      |
-| abiotically.co    | available | —              | —             | low    | 11     |
+| abiotically.co    | premium   | $103.50        | $103.50       | low    | 11     |
 | abnormally.co     | premium   | $116           | $116          | low    | 10     |
 | abolition.co      | premium   | $116           | $116          | low    | 9      |
 | abolitionise.co   | available | $4.98          | $45.48        | low    | 12     |
 | academies.co      | premium   | —              | —             | low    | 9      |
 | accentuates.co    | available | —              | —             | low    | 11     |
+| accessorise.co    | premium   | $517.50        | $517.50       | low    | 11     |
 | accrementitial.co | available | —              | —             | high   | 14     |
 | accrementition.co | available | $15.53         | $31.05        | high   | 14     |
 | accustomise.co    | available | $4.98          | $45.48        | low    | 11     |
@@ -58,8 +59,7 @@ The first 20 names of the file in alphabetical order.
 | adenological.co   | available | $15.53         | $31.05        | high   | 12     |
 | adjunctive.co     | premium   | $103.50        | $103.50       | low    | 10     |
 | adoring.co        | premium   | $302.50        | $302.50       | low    | 7      |
-| aerifier.co       | available | $19.49         | $38.99        | low    | 8      |
-| affiance.co       | premium   | $100           | —             | low    | 8      |
+| aechmea.co        | available | $12.50         | —             | low    | 7      |
 
 ## What is in the data
 
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 35,622 names in the live list today.
+- The files hold 1,000 rows of the 39,135 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
@@ -118,6 +118,7 @@ One-word domains by ending:
 - [.now](https://github.com/UniqueDomains/now-oneword-domains), [page](https://unique.domains/tld/now?utm_source=github&utm_medium=referral&utm_campaign=repo_co_oneword_domains&utm_content=related_tld_page)
 - [.org](https://github.com/UniqueDomains/org-oneword-domains), [page](https://unique.domains/tld/org?utm_source=github&utm_medium=referral&utm_campaign=repo_co_oneword_domains&utm_content=related_tld_page)
 - [.sh](https://github.com/UniqueDomains/sh-oneword-domains), [page](https://unique.domains/tld/sh?utm_source=github&utm_medium=referral&utm_campaign=repo_co_oneword_domains&utm_content=related_tld_page)
+- [.si](https://github.com/UniqueDomains/si-oneword-domains), [page](https://unique.domains/tld/si?utm_source=github&utm_medium=referral&utm_campaign=repo_co_oneword_domains&utm_content=related_tld_page)
 - [.to](https://github.com/UniqueDomains/to-oneword-domains), [page](https://unique.domains/tld/to?utm_source=github&utm_medium=referral&utm_campaign=repo_co_oneword_domains&utm_content=related_tld_page)
 - [.tv](https://github.com/UniqueDomains/tv-oneword-domains), [page](https://unique.domains/tld/tv?utm_source=github&utm_medium=referral&utm_campaign=repo_co_oneword_domains&utm_content=related_tld_page)
 - [.uk](https://github.com/UniqueDomains/uk-oneword-domains), [page](https://unique.domains/tld/uk?utm_source=github&utm_medium=referral&utm_campaign=repo_co_oneword_domains&utm_content=related_tld_page)
