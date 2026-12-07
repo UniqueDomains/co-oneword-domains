@@ -1,18 +1,18 @@
-# 20,130 Available One-Word .co Domains
+# 21,368 Available One-Word .co Domains
 
-20,130 one-word .co names are free to register today, from $2.20 the first year at Dynadot. Renewal there $31.20, 14 times the first year. 584 .co sales in the last 12 months, median $810.
+21,368 one-word .co names are free to register today, from $8.99 the first year at GoDaddy. Renewal there $42.99, five times the first year. 584 .co sales in the last 12 months, median $810.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/co?utm_source=github&utm_medium=referral&utm_campaign=repo_co_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 20,130 names at unique.domains/tld/co](https://unique.domains/tld/co?utm_source=github&utm_medium=referral&utm_campaign=repo_co_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/co-oneword-domains/raw/main/co.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/co-oneword-domains/raw/main/co.json) • [.com list (5,194 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (44,891 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (20,529)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/co-oneword-domains/stargazers)
+**[See all 21,368 names at unique.domains/tld/co](https://unique.domains/tld/co?utm_source=github&utm_medium=referral&utm_campaign=repo_co_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/co-oneword-domains/raw/main/co.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/co-oneword-domains/raw/main/co.json) • [.com list (5,574 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (47,469 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (20,529)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/co-oneword-domains/stargazers)
 
 **How many one-word .co domains are still available?**
 
-20,130 of the 98,313 .co names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+21,368 of the 101,512 .co names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .co domain cost?**
 
-Dynadot is the cheapest first year today at $2.20, and renews at $31.20.
+GoDaddy is the cheapest first year today at $8.99, and renews at $42.99.
 
 **What do .co domains sell for?**
 
@@ -40,12 +40,10 @@ The first 20 names of the file in alphabetical order.
 
 | domain            | status    | purchase_price | renewal_price | demand | length |
 | ----------------- | --------- | -------------- | ------------- | ------ | ------ |
-| abaxial.co        | premium   | $325           | $325          | low    | 7      |
 | abigails.co       | available | —              | —             | low    | 8      |
 | abiologic.co      | available | $19.49         | $38.99        | high   | 9      |
 | abiotically.co    | premium   | $103.50        | $103.50       | low    | 11     |
 | abnormally.co     | premium   | $116           | $116          | low    | 10     |
-| abolition.co      | premium   | $116           | $116          | low    | 9      |
 | abolitionise.co   | available | $4.98          | $45.48        | low    | 12     |
 | academies.co      | premium   | —              | —             | low    | 9      |
 | accentuates.co    | available | —              | —             | low    | 11     |
@@ -59,7 +57,9 @@ The first 20 names of the file in alphabetical order.
 | adenological.co   | available | $15.53         | $31.05        | high   | 12     |
 | adjunctive.co     | premium   | $103.50        | $103.50       | low    | 10     |
 | adoring.co        | premium   | $302.50        | $302.50       | low    | 7      |
+| adware.co         | resell    | —              | —             | low    | 6      |
 | aechmea.co        | available | $12.50         | —             | low    | 7      |
+| aerifier.co       | available | $19.49         | $38.99        | low    | 8      |
 
 ## What is in the data
 
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 39,135 names in the live list today.
+- The files hold 1,000 rows of the 42,659 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
