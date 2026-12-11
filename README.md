@@ -1,14 +1,14 @@
-# 27,460 Available One-Word .co Domains
+# 28,414 Available One-Word .co Domains
 
-27,460 one-word .co names are free to register today, from $8.99 the first year at GoDaddy. Renewal there $42.99, five times the first year. 583 .co sales in the last 12 months, median $810.
+28,414 one-word .co names are free to register today, from $8.99 the first year at GoDaddy. Renewal there $42.99, five times the first year. 587 .co sales in the last 12 months, median $810.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/co?utm_source=github&utm_medium=referral&utm_campaign=repo_co_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 27,460 names at unique.domains/tld/co](https://unique.domains/tld/co?utm_source=github&utm_medium=referral&utm_campaign=repo_co_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/co-oneword-domains/raw/main/co.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/co-oneword-domains/raw/main/co.json) • [.com list (7,977 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (56,178 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (20,529)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/co-oneword-domains/stargazers)
+**[See all 28,414 names at unique.domains/tld/co](https://unique.domains/tld/co?utm_source=github&utm_medium=referral&utm_campaign=repo_co_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/co-oneword-domains/raw/main/co.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/co-oneword-domains/raw/main/co.json) • [.com list (8,374 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (58,406 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (24,161)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/co-oneword-domains/stargazers)
 
 **How many one-word .co domains are still available?**
 
-27,460 of the 111,817 .co names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+28,414 of the 114,513 .co names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .co domain cost?**
 
@@ -16,7 +16,7 @@ GoDaddy is the cheapest first year today at $8.99, and renews at $42.99.
 
 **What do .co domains sell for?**
 
-583 .co sales in the last 12 months, median $810.
+587 .co sales in the last 12 months, median $810.
 
 ## Download
 
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 52,375 names in the live list today.
+- The files hold 1,000 rows of the 55,208 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
