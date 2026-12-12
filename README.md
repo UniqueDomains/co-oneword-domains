@@ -1,14 +1,14 @@
-# 28,414 Available One-Word .co Domains
+# 30,276 Available One-Word .co Domains
 
-28,414 one-word .co names are free to register today, from $8.99 the first year at GoDaddy. Renewal there $42.99, five times the first year. 587 .co sales in the last 12 months, median $810.
+30,276 one-word .co names are free to register today, from $8.99 the first year at GoDaddy. Renewal there $42.99, five times the first year. 587 .co sales in the last 12 months, median $810.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/co?utm_source=github&utm_medium=referral&utm_campaign=repo_co_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 28,414 names at unique.domains/tld/co](https://unique.domains/tld/co?utm_source=github&utm_medium=referral&utm_campaign=repo_co_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/co-oneword-domains/raw/main/co.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/co-oneword-domains/raw/main/co.json) • [.com list (8,374 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (58,406 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (24,161)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/co-oneword-domains/stargazers)
+**[See all 30,276 names at unique.domains/tld/co](https://unique.domains/tld/co?utm_source=github&utm_medium=referral&utm_campaign=repo_co_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/co-oneword-domains/raw/main/co.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/co-oneword-domains/raw/main/co.json) • [.com list (9,041 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (61,014 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (24,161)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/co-oneword-domains/stargazers)
 
 **How many one-word .co domains are still available?**
 
-28,414 of the 114,513 .co names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+30,276 of the 117,396 .co names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .co domain cost?**
 
@@ -43,6 +43,7 @@ The first 20 names of the file in alphabetical order.
 | abiologic.co      | available | $19.49         | $38.99        | high   | 9      |
 | abiotically.co    | premium   | $103.50        | $103.50       | low    | 11     |
 | abolitionise.co   | available | $4.98          | $45.48        | low    | 12     |
+| absorbable.co     | premium   | $103.50        | $103.50       | low    | 10     |
 | academies.co      | premium   | —              | —             | low    | 9      |
 | accelerative.co   | premium   | $100           | —             | low    | 12     |
 | accessorise.co    | premium   | $517.50        | $517.50       | low    | 11     |
@@ -59,7 +60,6 @@ The first 20 names of the file in alphabetical order.
 | adroitly.co       | premium   | $116           | $116          | low    | 8      |
 | adware.co         | resell    | —              | —             | low    | 6      |
 | aechmea.co        | available | $12.50         | —             | low    | 7      |
-| aerifier.co       | available | $19.49         | $38.99        | low    | 8      |
 
 ## What is in the data
 
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 55,208 names in the live list today.
+- The files hold 1,000 rows of the 57,623 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
