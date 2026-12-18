@@ -1,14 +1,14 @@
-# 39,567 Available One-Word .co Domains
+# 40,749 Available One-Word .co Domains
 
-39,567 one-word .co names are free to register today, from $7.98 the first year at Namecheap. Renewal there $45.48, six times the first year. 593 .co sales in the last 12 months, median $875.
+40,749 one-word .co names are free to register today, from $7.98 the first year at Namecheap. Renewal there $45.48, six times the first year. 593 .co sales in the last 12 months, median $875.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/co?utm_source=github&utm_medium=referral&utm_campaign=repo_co_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 39,567 names at unique.domains/tld/co](https://unique.domains/tld/co?utm_source=github&utm_medium=referral&utm_campaign=repo_co_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/co-oneword-domains/raw/main/co.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/co-oneword-domains/raw/main/co.json) • [.com list (13,045 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (72,907 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (26,210)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/co-oneword-domains/stargazers)
+**[See all 40,749 names at unique.domains/tld/co](https://unique.domains/tld/co?utm_source=github&utm_medium=referral&utm_campaign=repo_co_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/co-oneword-domains/raw/main/co.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/co-oneword-domains/raw/main/co.json) • [.com list (13,530 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (75,162 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (26,666)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/co-oneword-domains/stargazers)
 
 **How many one-word .co domains are still available?**
 
-39,567 of the 130,790 .co names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+40,749 of the 133,252 .co names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .co domain cost?**
 
@@ -40,7 +40,7 @@ The first 20 names of the file in alphabetical order.
 
 | domain            | status    | purchase_price | renewal_price | demand | length |
 | ----------------- | --------- | -------------- | ------------- | ------ | ------ |
-| abiologic.co      | available | $19.98         | $45.48        | low    | 9      |
+| abiologic.co      | available | $30            | $30           | low    | 9      |
 | abiotically.co    | premium   | $103.50        | $103.50       | low    | 11     |
 | abolitionise.co   | available | $4.98          | $45.48        | low    | 12     |
 | absorbable.co     | premium   | $103.50        | $103.50       | low    | 10     |
@@ -51,12 +51,12 @@ The first 20 names of the file in alphabetical order.
 | aciduric.co       | available | $30            | $30           | low    | 8      |
 | acrolect.co       | premium   | $130           | $130          | low    | 8      |
 | acupress.co       | available | $30            | $30           | low    | 8      |
+| addressivity.co   | available | $15.50         | $31.20        | low    | 12     |
 | adduction.co      | premium   | $116           | $116          | low    | 9      |
 | adjunctive.co     | premium   | $103.50        | $103.50       | low    | 10     |
 | admonisher.co     | premium   | $103.50        | $103.50       | low    | 10     |
 | adroitly.co       | premium   | $116           | $116          | low    | 8      |
 | adware.co         | resell    | —              | —             | low    | 6      |
-| aerifier.co       | available | $19.49         | $38.99        | low    | 8      |
 | affineness.co     | available | $19.98         | $45.48        | low    | 10     |
 | afforestment.co   | available | $15.53         | $31.05        | low    | 12     |
 | afterpains.co     | premium   | $116           | $116          | low    | 10     |
