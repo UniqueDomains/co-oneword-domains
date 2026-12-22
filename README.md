@@ -1,14 +1,14 @@
-# 46,673 Available One-Word .co Domains
+# 48,187 Available One-Word .co Domains
 
-46,673 one-word .co names are free to register today, from $7.98 the first year at Namecheap. Renewal there $45.48, six times the first year. 589 .co sales in the last 12 months, median $888.
+48,187 one-word .co names are free to register today, from $7.98 the first year at Namecheap. Renewal there $45.48, six times the first year. 588 .co sales in the last 12 months, median $889.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/co?utm_source=github&utm_medium=referral&utm_campaign=repo_co_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 46,673 names at unique.domains/tld/co](https://unique.domains/tld/co?utm_source=github&utm_medium=referral&utm_campaign=repo_co_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/co-oneword-domains/raw/main/co.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/co-oneword-domains/raw/main/co.json) • [.com list (15,817 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (82,493 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (28,304)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/co-oneword-domains/stargazers)
+**[See all 48,187 names at unique.domains/tld/co](https://unique.domains/tld/co?utm_source=github&utm_medium=referral&utm_campaign=repo_co_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/co-oneword-domains/raw/main/co.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/co-oneword-domains/raw/main/co.json) • [.com list (16,578 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (85,198 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (28,824)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/co-oneword-domains/stargazers)
 
 **How many one-word .co domains are still available?**
 
-46,673 of the 141,844 .co names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+48,187 of the 144,892 .co names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .co domain cost?**
 
@@ -16,7 +16,7 @@ Namecheap is the cheapest first year today at $7.98, and renews at $45.48.
 
 **What do .co domains sell for?**
 
-589 .co sales in the last 12 months, median $888.
+588 .co sales in the last 12 months, median $889.
 
 ## Download
 
@@ -49,11 +49,11 @@ The first 20 names of the file in alphabetical order.
 | accessorise.co    | premium   | $517.50        | $517.50       | low    | 11     |
 | accrementition.co | available | $15.53         | $31.05        | high   | 14     |
 | achievability.co  | available | $15.53         | $31.05        | low    | 13     |
-| aciduric.co       | available | $30            | $30           | low    | 8      |
 | acrolect.co       | premium   | $130           | $130          | low    | 8      |
 | acupress.co       | available | $30            | $30           | low    | 8      |
 | addressivity.co   | available | $15.50         | $31.20        | low    | 12     |
 | adjunctive.co     | premium   | $103.50        | $103.50       | low    | 10     |
+| adminiculate.co   | available | $15.50         | $31.20        | low    | 12     |
 | admonisher.co     | premium   | $103.50        | $103.50       | low    | 10     |
 | adroitly.co       | premium   | $116           | $116          | low    | 8      |
 | adware.co         | resell    | —              | —             | low    | 6      |
